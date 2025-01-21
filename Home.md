@@ -41,6 +41,7 @@ for (auto [deltaRow, deltaCol] : DELTAS) {
 - `colIndex`: Current column index in the grid.
 - `currentRow`: Represents the current row during traversal.
 - `currentCol`: Represents the current column during traversal.
+- `nextRow`, `nextCol`: Next row and column indices to be processed.
 - `IS_ACCESSIBLE`: Represents a cell in the grid that can be accessed (e.g., value 1).
 
 ---
@@ -82,4 +83,3 @@ if (canMoveNext) {
 - `visited`: Tracks whether a node or cell has been visited.
 - `currentNode`: Represents the current node being processed.
 - `neighbor`: Represents a neighboring node of the current node.
-- `nextRow`, `nextCol`: Next row and column indices to be processed.

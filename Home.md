@@ -12,17 +12,19 @@
 
 ## Direction and Movement Variables
 - `DIRECTIONS`: Represents movement directions for up, down, left, and right.
+- `DELTAS`: Represents the row and column changes for each direction.
 
 ### Example:
 ```cpp
-constexpr array<pair<int, int>, 4> DIRECTIONS = {
+constexpr int DIRECTIONS = 4;
+constexpr array<pair<int, int>, DIRECTIONS> DELTAS = {
     {-1, 0},  // Up
     {0, 1},   // Right
     {1, 0},   // Down
     {0, -1}   // Left
 };
 
-for (auto [deltaRow, deltaCol] : DIRECTIONS) {
+for (auto [deltaRow, deltaCol] : DELTAS) {
     int nextRow = currentRow + deltaRow;
     int nextCol = currentCol + deltaCol;
 
@@ -39,6 +41,7 @@ for (auto [deltaRow, deltaCol] : DIRECTIONS) {
 - `colIndex`: Current column index in the grid.
 - `currentRow`: Represents the current row during traversal.
 - `currentCol`: Represents the current column during traversal.
+- `IS_ACCESSIBLE`: Represents a cell in the grid that can be accessed (e.g., value 1).
 
 ---
 
@@ -80,4 +83,3 @@ if (canMoveNext) {
 - `currentNode`: Represents the current node being processed.
 - `neighbor`: Represents a neighboring node of the current node.
 - `nextRow`, `nextCol`: Next row and column indices to be processed.
-
